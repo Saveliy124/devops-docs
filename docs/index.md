@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес сайта: https://saveliy124.github.io/devops-docs/
+
+Сведения о сборке доступны в файле `build.txt`.
