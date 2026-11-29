@@ -1,0 +1,13 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по проверке и публикации изменений
+site_author: Кан Савелий Намович
+site_url: https://saveliy124.github.io/devops-docs/
+repo_name: Saveliy124/devops-docs
+repo_url: https://github.com/Saveliy124/devops-docs
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
